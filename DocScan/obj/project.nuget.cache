@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "dgSpecHash": "2T7burYy+Jw=",
+  "success": false,
+  "projectFilePath": "D:\\My Folder\\Spanco\\WorkingFolder\\DocScan\\DocScan\\DocScan.vbproj",
+  "expectedPackageFiles": [
+    "D:\\Users\\Azmin\\.nuget\\packages\\google.api.commonprotos\\2.7.0\\google.api.commonprotos.2.7.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\google.api.gax\\4.3.0\\google.api.gax.4.3.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\google.api.gax.grpc\\4.3.0\\google.api.gax.grpc.4.3.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\google.apis\\1.58.0\\google.apis.1.58.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\google.apis.auth\\1.58.0\\google.apis.auth.1.58.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\google.apis.core\\1.58.0\\google.apis.core.1.58.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\google.cloud.vision.v1\\3.3.0\\google.cloud.vision.v1.3.3.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\google.longrunning\\3.0.0\\google.longrunning.3.0.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\google.protobuf\\3.21.0\\google.protobuf.3.21.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\grpc.auth\\2.51.0\\grpc.auth.2.51.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\grpc.core.api\\2.51.0\\grpc.core.api.2.51.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\grpc.net.client\\2.51.0\\grpc.net.client.2.51.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\grpc.net.common\\2.51.0\\grpc.net.common.2.51.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0\\microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\6.0.0\\microsoft.extensions.dependencyinjection.abstractions.6.0.0.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\3.0.3\\microsoft.extensions.logging.abstractions.3.0.3.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\newtonsoft.json\\13.0.2\\newtonsoft.json.13.0.2.nupkg.sha512",
+    "D:\\Users\\Azmin\\.nuget\\packages\\system.memory\\4.5.3\\system.memory.4.5.3.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package DevExpress.Document.Processor. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages, nuget.org",
+      "projectPath": "D:\\My Folder\\Spanco\\WorkingFolder\\DocScan\\DocScan\\DocScan.vbproj",
+      "filePath": "D:\\My Folder\\Spanco\\WorkingFolder\\DocScan\\DocScan\\DocScan.vbproj",
+      "libraryId": "DevExpress.Document.Processor",
+      "targetGraphs": [
+        "net6.0-windows7.0"
+      ]
+    }
+  ]
+}
